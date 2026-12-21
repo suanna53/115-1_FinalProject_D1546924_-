@@ -1,0 +1,9 @@
+WIFI_SSID = "Anna"
+WIFI_PASS = "112233445566"
+
+STUDENT_ID = "D1546924"
+
+BROKER = "mqtt.clearsky.idv.tw"
+PORT = 1883
+MQTT_USER = "aita"
+MQTT_PASS = "AITAb109"
