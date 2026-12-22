@@ -7,7 +7,7 @@ name = "iot-pc"
 version = "0.1.0"
 source = { virtual = "." }
 dependencies = [
-    { name = "paho-mqtt" },
+{ name = "paho-mqtt" },
 ]
 
 [package.metadata]
