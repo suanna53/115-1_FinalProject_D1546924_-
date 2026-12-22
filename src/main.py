@@ -34,14 +34,6 @@ def on_message(client, userdata, msg):
 
     print(f"[RECV] {msg.topic} -> {payload}")
 
-    # 依你的 storage.py / analysis.py 實際函式名稱調整：
-    # 例如：
-    # from src import storage, analysis
-    # storage.append_record(payload)
-    # summary = analysis.summarize([payload])
-    # print(f"[SUMMARY] {summary}")
-
-
 def main():
     signal.signal(signal.SIGINT, handle_sigint)
 
